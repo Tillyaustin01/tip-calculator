@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tip Calculator</title>
+<style>
+body{font-family:Arial;background:#fef3c7;padding:30px}
+main{max-width:420px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#d97706;color:white;border:0;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Tip Calculator</h1>
+<label>Bill Amount</label>
+<input id="bill" type="number" min="0" placeholder="Enter bill">
+<label>Tip Percentage</label>
+<input id="tip" type="number" min="0" max="100" value="10">
+<label>Number of People</label>
+<input id="people" type="number" min="1" value="1">
+<button onclick="calculate()">Calculate</button>
+<h3 id="result">Your result will appear here</h3>
+</main>
+<script>
+function calculate(){
+let b=Number(bill.value),t=Number(tip.value),p=Number(people.value);
+if(bill.value===""||tip.value===""||people.value===""||
+!Number.isFinite(b)||b<0||!Number.isFinite(t)||t<0||t>100||
+!Number.isInteger(p)||p<1){
+result.textContent="Please enter valid values.";return;
+}
+let total=b*(1+t/100);
+result.textContent="Total: "+total.toFixed(2)+
+" | Per person: "+(total/p).toFixed(2);
+}
+</script>
+</body>
+</html>
