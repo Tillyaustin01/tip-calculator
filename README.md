@@ -7,3 +7,5 @@ Simplify tip calculations for everyday use.
 ## Key Benefits
 - Faster tip calculations
 - Convenient bill management
+## Future Improvements
+- Add customizable tip percentages.
