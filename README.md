@@ -9,3 +9,5 @@ Simplify tip calculations for everyday use.
 - Convenient bill management
 ## Future Improvements
 - Add customizable tip percentages.
+## Usage Tips
+Enter the correct bill amount before calculating tips.
