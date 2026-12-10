@@ -11,3 +11,5 @@ Simplify tip calculations for everyday use.
 - Add customizable tip percentages.
 ## Usage Tips
 Enter the correct bill amount before calculating tips.
+## Testing Checklist
+- [ ] Check calculations with different tip percentages.
